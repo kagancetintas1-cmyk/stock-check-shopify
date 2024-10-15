@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Is this stock photo what it claims to be?",
+        "widget": "ai"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
